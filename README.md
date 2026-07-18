@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Jawad 👋
 
-<!--
-**neurovita2026/neurovita2026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of NeuroVita 🧠
 
-Here are some ideas to get you started:
+I build AI-powered technologies focused on preventive cognitive health.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Current Project
+
+### NeuroVita
+
+Helping people protect their brains before disease appears.
+
+---
+
+## 🧠 Interests
+
+- Artificial Intelligence
+- Healthcare
+- Medicine
+- Neuroscience
+- Preventive Health
+
+---
+
+## 📚 Currently Learning
+
+- HTML
+- CSS
+- JavaScript
+- Git
+- GitHub
+- AI
+
+---
+
+## 🌍 Connect with me
+
+🌐 https://neurovita.menoon.org
